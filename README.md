@@ -1,6 +1,6 @@
 # Hi, I'm Irfan Hossain👋
 
-I enjoy building, optimizing, and figuring out how things actually work. Most days I'm balancing HSC Science, tweaking modest hardware for better performance, and learning new tools along the way.
+I enjoy building, optimizing, and figuring out how things actually work. Most days I'm balancing Academic study , tweaking modest hardware for better performance, and learning new tools along the way.
 
 ---
 
