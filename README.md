@@ -13,7 +13,7 @@ I enjoy building, optimizing, and figuring out how things actually work. Most da
 - Learning Python, Git, and practical scripting for automation
 - Exploring basic front-end and back-end web development
 - Getting into C, C++, and how operating system kernels work
-- Photography, color grading in Lightroom, and video editing in CapCut
+- Photography, color grading in Lightroom, and video editing 
 - Optimizing low-end hardware and finding clean software workarounds
 - Playing tactical shooters and indie games with friends
 
